@@ -140,6 +140,7 @@ class CapabilitiesTest extends TestCase {
 			'remind-me-later',
 			'bots-v1',
 			'markdown-messages',
+			'note-to-self',
 			'message-expiration',
 			'reactions',
 		];
